@@ -13,6 +13,7 @@
 | [04-价值函数.md](04-价值函数.md) | 动作价值函数 $Q_\pi$、状态价值函数 $V_\pi$、策略的好坏 $\mathbb E_S[V_\pi(S)]$、最优动作价值函数 $Q^\star$ |
 | [05-OpenAI-Gym.md](05-OpenAI-Gym.md) | 用 Gym 环境把上面的概念对应到代码 |
 | [06-几种学习方式.md](06-几种学习方式.md) | AI 如何控制 agent：Policy-Based、Value-Based，以及补充的 Actor-Critic、Model-Based、模仿学习 |
+| [07-价值学习与策略学习的区别.md](07-价值学习与策略学习的区别.md) | Value-Based 与 Policy-Based 的训练目标对比：为什么 Q-learning 不需要策略网络、"确定性 vs 生成式"类比错在哪、什么时候两个网络都要更新 |
 
 ## 记号约定
 
